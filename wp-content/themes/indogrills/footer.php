@@ -30,7 +30,7 @@
         <ul class="fcontact">
           <li><?php echo indogrills_icon('mail'); ?><a href="mailto:<?php echo esc_attr(indogrills_contact_email()); ?>"><?php echo esc_html(indogrills_contact_email()); ?></a></li>
           <li><?php echo indogrills_icon('phone'); ?><a href="tel:+919175694563">+91 91756 94563</a></li>
-          <li><?php echo indogrills_icon('pin'); ?><span>Mumbai, Maharashtra, India</span></li>
+          <li><?php echo indogrills_icon('pin'); ?><span>H. No. 1425, Krushna Compound, Samta Nagar, Sativali, Vasai (East), Mumbai, Maharashtra, India</span></li>
         </ul>
       </div>
     </div>
