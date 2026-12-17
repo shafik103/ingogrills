@@ -111,6 +111,7 @@ function ig_org() {
         'description' => 'Manufacturer of AC grills, diffusers, dampers and other HVAC air distribution products in Mumbai.',
         'telephone' => IG_PHONE,
         'email' => indogrills_contact_email(),
+        'taxID' => '27DVNPS2103F1ZK',
         'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'H. No. 1425, Krushna Compound, Samta Nagar, Sativali, Vasai (East)', 'addressLocality' => 'Mumbai', 'addressRegion' => 'Maharashtra', 'addressCountry' => 'IN'],
         'areaServed' => ['Mumbai', 'Navi Mumbai', 'Thane', 'Maharashtra', 'India'],
     ];

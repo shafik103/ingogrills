@@ -13,6 +13,7 @@
     <span class="tb-links">
       <a href="mailto:<?php echo esc_attr(indogrills_contact_email()); ?>"><?php echo indogrills_icon('mail'); ?><?php echo esc_html(indogrills_contact_email()); ?></a>
       <a href="tel:+919175694563"><?php echo indogrills_icon('phone'); ?>+91 91756 94563</a>
+      <span class="tb-gst"><?php echo indogrills_icon('doc'); ?>GSTIN: 27DVNPS2103F1ZK</span>
     </span>
   </div>
 </div>
